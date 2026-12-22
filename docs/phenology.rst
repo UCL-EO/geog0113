@@ -9,7 +9,7 @@ We have dealt with ideas of plant biomass (Carbon) accumulation. How this biomas
 Crop Phenology
 ----------------
 
- For a field crop such as winter wheat, you will no doubt have seen fields being planted in the Autumn and a low crop cover appearing over the Winter as the seeds germinate and develop leaves to allow photosynthesis. As the weather warms, tillering starts, followed by stem elongation, and finally the wheat grains appear, develop and ripen. This process is described as plant `phenology <http://en.wikipedia.org/wiki/Phenology>`_. In crop models, this is usually quite detailed. One example of this is the `Zadok <http://www.fao.org/DOCREP/006/X8234E/x8234e05.htm>`_ scale:
+ For a field crop such as winter wheat, you will no doubt have seen fields being planted in the Autumn and a low crop cover appearing over the Winter as the seeds germinate and develop leaves to allow photosynthesis. As the weather warms, tillering starts, followed by stem elongation, and finally the wheat grains appear, develop and ripen. This process is described as plant `phenology <http://en.wikipedia.org/wiki/Phenology>`_. In crop models, this is usually quite detailed. One example of this is the `Zadoks <http://www.fao.org/DOCREP/006/X8234E/x8234e05.htm>`_ scale:
 
 
 .. figure:: figures/x8234e04.jpg
