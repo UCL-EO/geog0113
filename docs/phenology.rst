@@ -51,11 +51,9 @@ Although in many crops leaves continually die as new ones are produced at the to
 Phenology
 ---------
 
-
-.. figure:: http://www.uwgb.edu/biodiversity/phenology/arbo_seasons2009_04gf_canopy120.jpg
+.. figure:: https://www.uwgb.edu/biodiversity-old/phenology/2009/phen200903_icon.jpg
     :align: center
-
-.. figure:: http://www.uwgb.edu/biodiversity/phenology/arbo_seasons2009_02gf120.jpg
+.. figure:: https://www.uwgb.edu/biodiversity-old/phenology/2009/phen200908_icon.jpg
     :align: center
 
 Images of forest phenology. **Source**: `UWGB <http://www.uwgb.edu/biodiversity/phenology/>`_
